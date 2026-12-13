@@ -1,0 +1,1 @@
+Morda bi lahko poskusil še naključno začetno stanje verižice; pri TSP moja poenostavitev morda ni popolnoma splošna, saj so izbire bolj omejene, vendar nakaže problem v delovanju pri večjih številih mest.
